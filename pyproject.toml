@@ -1,6 +1,6 @@
 [project]
 name = "multiproof"
-version = "0.1.10"
+version = "0.1.11"
 description = "A Python library to generate merkle trees and merkle proofs."
 authors = [{ name = "StakeWise Labs", email = "info@stakewise.io" }]
 readme = "README.md"
@@ -20,9 +20,9 @@ packages = [
 
 [tool.poetry.dependencies]
 python = "^3.12"
-eth-abi = "^5.0.1"
-eth-utils = ">=5.1.0"
-eth-hash = {extras = ["pycryptodome"], version = "^0.7.0"}
+eth-abi = "^6.0.0"
+eth-utils = "^6.0.0"
+eth-hash = {extras = ["pycryptodome"], version = "^0.8.0"}
 
 [tool.poetry.group.dev.dependencies]
 pylint = "==3.3.9"
